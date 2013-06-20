@@ -8,7 +8,7 @@
 
 **Attributions and Disclaimer:** This work is based upon work supported by the Defense Advance Research Project Agency (DARPA) and Space and Naval Warfare Systems Center Pacific under Contract N66001-11-C-4006.  Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the Defense Advance Research project Agency (DARPA) and Space and Naval Warfare Systems Center Pacific.  
 
-**Document Information: **Version 1.05; June 20, 2013; Comments to: daz@media.mit.edu; Authoritative openPDS version: [http://hd.media.mit.edu/#rules](http://hd.media.mit.edu/#rules); System Rules research project site: [http://ecitizen.mit.edu/modelrules](http://ecitizen.mit.edu/modelrules); Current draft versions: [https://github.com/HumanDynamics/SystemRules](https://github.com/HumanDynamics/SystemRules)
+**Document Information: ** Version 1.05; June 20, 2013; Comments to: daz@media.mit.edu; Authoritative openPDS version: [http://hd.media.mit.edu/#rules](http://hd.media.mit.edu/#rules); System Rules research project site: [http://ecitizen.mit.edu/modelrules](http://ecitizen.mit.edu/modelrules); Current draft versions: [https://github.com/HumanDynamics/SystemRules](https://github.com/HumanDynamics/SystemRules)
 
 # Preface
 
