@@ -25,4 +25,6 @@ Thought experiment: You are a drug dealer.  You typically deal drugs at a partic
 
 (JLV): For the above reason, I think the advances we are seeing (and have seen) in what could be characterized as a couple system, are many. Possibilities may be found in vehicle automation (not just self-driving but think of navigation and trip scheduling); home automation; algorithmic policing; etc.
 
-"Mental prostheses"
+"Mental prostheses" -- Greeley at Stanford Law
+
+fMRI results as evidence
