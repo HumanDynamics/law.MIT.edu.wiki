@@ -1,3 +1,12 @@
 Notes:
 
-The fourth and fifth amendments seem to distinguish between human "data" (artifacts that can be searched) and "code" (internal cognition that has protection from self-incrimination).  The fundamental question is whether "extended cognition" in the form of technical systems that assist human cognition (learning systems) or that physically extend it (implants?) are "data" (subject to fourth amendment search) or "code" (protected from self-incrimination by the fifth amendment)
+* The fourth and fifth amendments seem to distinguish between human "data" (artifacts that can be searched) and "code" (internal cognition that has protection from self-incrimination).  The fundamental question is whether "extended cognition" in the form of technical systems that assist human cognition (learning systems) or that physically extend it (implants?) are "data" (subject to fourth amendment search) or "code" (protected from self-incrimination by the fifth amendment).
+
+Levels of "extended cognition":
+* Physically part of your brain or attached to your brain.
+* Interacting with your internal cognitive thought processes.
+* A feedback loop.  The system learns about you, makes suggestions, and you act on them, thereby generating new data for learning.
+* A learning system.  The system learns about you and makes inferences.
+
+Thought experiment: You are a drug dealer.  You typically deal drugs at a particular intersection.  Google Now learns...
+
