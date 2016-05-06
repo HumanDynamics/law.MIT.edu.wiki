@@ -2,6 +2,11 @@ Notes on Shared Interests in Topic:
 
 *  "Extended Cognition" is not yet a broadly defined term -  what should the definition or options for the definition be?  How do we know when it is happening or not?
 
+* Is it true that we are at a major inflection point with AI generally and that there are imminently going to be profound changes that will pose significant challenges to law and many other fields?  EG: The motivation for this White House initiative suggest this is a factor: Notes on Shared Interests in Topic:
+
+*  "Extended Cognition" is not yet a broadly defined term -  what should the definition or options for the definition be?  How do we know when it is happening or not?
+
+
 
 * The fourth and fifth amendments seem to distinguish between human "data" (artifacts that can be searched) and "code" (internal cognition that has protection from self-incrimination).  The fundamental question is whether "extended cognition" in the form of technical systems that assist human cognition (learning systems) or that physically extend it (implants?) are "data" (subject to fourth amendment search) or "code" (protected from self-incrimination by the fifth amendment).
 
