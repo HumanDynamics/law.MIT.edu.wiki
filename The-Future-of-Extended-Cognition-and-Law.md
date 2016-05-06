@@ -2,9 +2,10 @@ Notes on Shared Interests in Topic:
 
 *  (Dazza) "Extended Cognition" is not yet a broadly defined term -  what should the definition or options for the definition be?  How do we know when it is happening or not?
 
-** (Dazza) Is it true that we are at a major inflection point with AI generally and that there are imminently going to be profound changes that will pose significant challenges to law and many other fields?  EG: The motivation for this White House initiative suggest this is a factor: Notes on Shared Interests in Topic:
+** (Dazza) Is it true that we are at a major inflection point with AI generally and that there are imminently going to be profound changes that will pose significant challenges to law and many other fields?  EG: The motivation for this [White House initiative suggest this is a factor](Notes on Shared Interests in Topic:
 
 *  "Extended Cognition" is not yet a broadly defined term -  what should the definition or options for the definition be?  How do we know when it is happening or not?
+)
 
 
 ** (JEF) We are certainly entering a golden age for pattern matching.  A lot of long-term research endeavors in this area are starting to come to fruition in a lot of different industrial domains (deepmind, self-driving cars, etc.)
