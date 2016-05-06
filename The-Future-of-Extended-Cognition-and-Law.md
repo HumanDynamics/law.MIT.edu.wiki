@@ -10,3 +10,4 @@ Levels of "extended cognition":
 
 Thought experiment: You are a drug dealer.  You typically deal drugs at a particular intersection.  Google Now learns this intersection and consistently suggests directions to this location.  Does this qualify as cognition? Does it receive fifth amendment protection, or is it subject to fifth amendment search?  What if Google doesn't learn initially, but starts making suggestions about good locations to deal drugs that you tend to follow, thereby creating a feedback loop?
 
+(JLV): My thinking of "extended cognition" is generally in line with Andy Clark's concepts along these lines. Specifically, 
