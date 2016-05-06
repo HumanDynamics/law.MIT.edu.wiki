@@ -8,5 +8,5 @@ Levels of "extended cognition":
 * A feedback loop.  The system learns about you, makes suggestions, and you act on them, thereby generating new data for learning.
 * A learning system.  The system learns about you and makes inferences.
 
-Thought experiment: You are a drug dealer.  You typically deal drugs at a particular intersection.  Google Now learns...
+Thought experiment: You are a drug dealer.  You typically deal drugs at a particular intersection.  Google Now learns this intersection and consistently suggests directions to this location.  Does this qualify as cognition? Does it receive fifth amendment protection, or is it subject to fifth amendment search?  What if Google doesn't learn initially, but starts making suggestions about good locations to deal drugs that you tend to follow, thereby creating a feedback loop?
 
