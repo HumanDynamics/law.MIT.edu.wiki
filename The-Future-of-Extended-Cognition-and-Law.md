@@ -28,3 +28,18 @@ Thought experiment: You are a drug dealer.  You typically deal drugs at a partic
 "Mental prostheses" -- Greeley at Stanford Law
 
 fMRI results as evidence
+
+----
+Key Resources to Explore:
+
+
+*  Institute for Cognitive Prosthetics
+http://brain-rehab.com/
+
+
+* Adaptive Cognitive Prosthetic
+https://blog.in-part.com/in-part-s-technology-of-the-week-no-3-adaptive-cognitive-prosthetic/
+
+* Cognitive Prosthetics for Fostering Learning: A View from the Learning Sciences
+by: Janet L. Kolodner   
+http://www.aaai.org/ojs/index.php/aimagazine/article/view/34-50
