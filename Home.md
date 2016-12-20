@@ -2,4 +2,4 @@
 
 ---
 
-**NOTE:** During the month of November, 2016 content and structure of this Wiki are subject to change while this site is under active development.
+**NOTE:** During the month of December, 2016 content and structure of this Wiki are subject to change while this site is under active development.
